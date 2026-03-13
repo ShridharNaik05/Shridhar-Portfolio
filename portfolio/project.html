@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shridhar Naik | Front-End Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Shridhar Naik<span>.</span></h1>
+      <nav>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="content">
+      <h2>Hello, I'm <span>Shridhar Naik</span></h2>
+      <h3>Front-End Developer | UI/UX Designer</h3>
+      <p>I build clean, modern, and responsive web applications that deliver seamless user experiences.</p>
+      <div class="buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+      </div>
+    </div>
+    <div class="scroll-down"><i class="fa-solid fa-angles-down"></i></div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section fade-up">
+    <div class="container about-container">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>I'm a front-end developer passionate about creating intuitive, accessible, and visually appealing interfaces. My goal is to merge creativity with technology to deliver memorable digital experiences.</p>
+        <p>I’m skilled in modern web technologies and love collaborating on innovative projects that challenge me to learn and grow.</p>
+        <a href="#" class="btn primary">Download Resume</a>
+      </div>
+      <div class="about-img">
+        <img src="D:\portfolio\WhatsApp Image 2025-10-24 at 09.39.52_8079752c.jpg" alt="Shridhar Naik">
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section fade-up">
+    <h2>Skills & Tools</h2>
+    <div class="skills-grid">
+      <div class="skill"><i class="fab fa-html5"></i> HTML5</div>
+      <div class="skill"><i class="fab fa-css3-alt"></i> CSS3</div>
+      <div class="skill"><i class="fab fa-js"></i> JavaScript</div>
+      <div class="skill"><i class="fab fa-react"></i> React</div>
+      <div class="skill"><i class="fab fa-node-js"></i> Node.js</div>
+      <div class="skill"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+      <div class="skill"><i class="fab fa-figma"></i> Figma</div>
+      <div class="skill"><i class="fas fa-database"></i> MongoDB</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section fade-up">
+    <h2>Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="C:\Users\shrid\OneDrive\Pictures\Screenshots\Screenshot (22).png" alt="Portfolio Website">
+        <div class="project-overlay">
+          <h3>Portfolio Website</h3>
+          <p>Modern portfolio showcasing skills, projects, and experience.</p>
+          <a href="#" class="btn small">View</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://s3-alpha.figma.com/hub/file/2638528018/resized/1200x720/f98b928c-3089-4c2e-9759-8076ea0c1652-cover.png" alt="Weather App">
+        <div class="project-overlay">
+          <h3>Weather App</h3>
+          <p>React app displaying live weather data using OpenWeather API.</p>
+          <a href="#" class="btn small">View</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="C:\Users\shrid\OneDrive\Pictures\Screenshots\Screenshot (21).png" alt="E-commerce UI">
+        <div class="project-overlay">
+          <h3>E-commerce UI</h3>
+          <p>Clean and responsive UI prototype for an online store.</p>
+          <a href="#" class="btn small">View</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section fade-up">
+    <h2>Let's Connect</h2>
+    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+    <div class="contact-info">
+      <p><i class="fa-solid fa-envelope"></i> shridharnaikmirjan1@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+    </div>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Shridhar Naik | Designed with ❤️</p>
+  </footer>
+
+  <script>
+    // Scroll Animation
+    const faders = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    });
+    faders.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
